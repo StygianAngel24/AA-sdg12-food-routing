@@ -1,0 +1,15 @@
+﻿source,target,distance_km,traffic_mult,Notes
+D1,C2,13.8,1.2,Nearby link (MEDIUM traffic)
+D1,C3,11.0,1.4,Nearby link (HEAVY traffic)
+D1,C5,8.3,1.4,Borderline link (HEAVY traffic)
+D2,C1,4.0,1.2,Nearby link (MEDIUM traffic)
+D2,C5,7.8,1.2,Borderline link (MEDIUM traffic)
+D2,C6,2.2,1.0,Nearby link (LIGHT traffic)
+C3,C2,7.1,1.2,Bridge: D1 -> C3 -> C2 vs. direct D1 -> C2
+C6,C1,3.4,1.4,Bridge: D2 -> C6 -> C1 vs. direct D2 -> C1
+C5,C7,2.2,1.0,Bridge: connects Bukit Baru cluster
+C7,C4,4.0,1.0,Bridge: reaches C4 via C5 -> C7 -> C4
+C1,C5,7.8,1.2,Bridge: D2 -> C1 -> C5 vs. direct D2 -> C5
+C3,C5,11,1.2,Bridge: D1 -> C3 -> C5 vs. direct D1 -> C5
+C2,C4,10.2,1,Bridge: D1 -> C2 -> C4 vs. multi-hop C5 -> C7 -> C4
+C4,C6,10.9,1.2,Bridge: D2 -> C6 -> C4 vs. multi-hop C5 -> C7 -> C4
